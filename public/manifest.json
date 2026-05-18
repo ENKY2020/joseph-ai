@@ -1,0 +1,26 @@
+{
+  "name": "Joseph AI - Banking The Unbanked MSMEs",
+  "short_name": "Joseph AI",
+  "description": "Joseph AI helps MSMEs join groups, train, save, and prepare for SACCO-linked loan readiness.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#004cd5",
+  "categories": ["finance", "education", "business"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

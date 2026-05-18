@@ -1,0 +1,42 @@
+export const trainingUnits = [
+  {
+    id: 1,
+    unit: "Unit 1",
+    title: "Financial Literacy",
+    description: "Learn saving discipline, budgeting, debt control, and SACCO basics.",
+    duration: "45 mins",
+    status: "completed",
+  },
+  {
+    id: 2,
+    unit: "Unit 2",
+    title: "SACCO & Savings Discipline",
+    description: "Understand group savings, member contributions, and loan qualification.",
+    duration: "50 mins",
+    status: "completed",
+  },
+  {
+    id: 3,
+    unit: "Unit 3",
+    title: "Technology Entrepreneurship",
+    description: "Learn how small businesses can use digital tools to grow.",
+    duration: "1 hr",
+    status: "in-progress",
+  },
+  {
+    id: 4,
+    unit: "Unit 4",
+    title: "Digital Marketing",
+    description: "Use WhatsApp, social media, and content to reach more customers.",
+    duration: "40 mins",
+    status: "pending",
+  },
+  {
+    id: 5,
+    unit: "Unit 5",
+    title: "Record Keeping",
+    description: "Track sales, expenses, savings, and repayments clearly.",
+    duration: "35 mins",
+    status: "pending",
+  },
+];
